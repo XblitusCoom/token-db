@@ -1,2 +1,2 @@
 # token-db
-Databse by smothing script
+Databse by smothing scrip
